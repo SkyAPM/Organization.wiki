@@ -18,3 +18,6 @@ Mircro-service, Cloud Native and container-based architecture system are becomin
 # Rationale
 There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
 The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us more global contributors and more popular. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
+
+# Initial Goals
+Our initial goals are to bring Skywalking, SkywalkingUI and the documents about them into the ASF.
