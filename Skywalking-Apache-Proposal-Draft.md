@@ -22,7 +22,7 @@ Skywalking includes these primary parts:
 1. Provide Collector, which accepts the `tracing data protocol suit`, and does the analysis and aggregation inside for detecting the relationships among applications and services, generating the metrics, and altering.
 1. Provided our own UI, which visualizes the topological graph of related applications and services, trace stack, metrics and alerting.
 
-Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`.
+Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`. The founder of the project, Wu Sheng, is the member of these organizations, 
 
 There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
 The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us more global contributors and more popular. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
@@ -38,4 +38,12 @@ We are welcome and spend a lot of energy to help them.
 
 ## Community
 OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
-The contributors, who can provide employer informantions, are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor), cig.cn, hecom.cn, www.suixingpay.com**
+The contributors, who can provide employer informantions, are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor), jd.com, cig.cn, hecom.cn, www.suixingpay.com**.
+
+# Known Risks
+The project is well known in global tracing and APM field. Just the contributors, committers and confirmed product use cases are all from China. I am not sure this is a risk, but definitely a challenge to us.
+
+# Orphaned products
+The contributors and community cooperation brings the project from a small concept into a real APM system. So far, many companies, e.g. Huawei DevCloud, dangdang.com, tydic, jd.com, have their own independency contribute team for Skywalking. So this is not risk of any signs of orphaned or abandoned code.
+
+
