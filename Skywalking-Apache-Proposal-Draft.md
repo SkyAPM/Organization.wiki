@@ -37,4 +37,5 @@ Also after I joined Huawei in this year, Huawei DevCloud decided to contribute a
 We are welcome and spend a lot of energy to help them.
 
 ## Community
+OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
 
