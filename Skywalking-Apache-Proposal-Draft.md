@@ -56,7 +56,7 @@ The founder of the project, Wu Sheng, is an open source lover. He contributed fo
 
 Gao Hongtao, our committer team member, is the major maintainer of [sharding-jdbc](https://github.com/shardingjdbc/sharding-jdbc) and [elastic-job](https://github.com/elasticjob/elastic-job) since 2014.
 
-The project are following these two experienced open source people's guidance.
+The project are following these two experienced open source people's guidance. And glad to learn from Apache Way.
 
 ## Homogenous Developers
 The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#community) section.
