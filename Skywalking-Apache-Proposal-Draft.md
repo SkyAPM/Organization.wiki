@@ -25,7 +25,7 @@ Skywalking includes these primary parts:
 Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`. The founder of the project, Wu Sheng, is the member of these organizations, 
 
 There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
-The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us more global contributors and more popular. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
+The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us works in a more global and open way. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
 
 # Initial Goals
 Our initial goals are to bring Skywalking into the ASF. The most important things are following ASF's governance module, and integrating with Apache development process. Also move the existing codebase to Apache.
@@ -67,4 +67,46 @@ Most members of the PMC and Committer Team, are paid by their employer(Huawei, T
 ## Relationships with Other Apache Products
 Not related with other Apache products directly.
 
+## A Excessive Fascination with the Apache Brand
+The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. But we will not use the Apache brand for marketing and persuading some people or organization to join us. Further more, with the help of Incubator PMC, we make sure that we can follow the rules and ensure the brand policies are repected.
 
+## Documentation
+Documents are hosted in GitHub WIKI:
+https://github.com/OpenSkywalking/skywalking/wiki
+
+## Initial Source
+* https://github.com/OpenSkywalking/skywalking
+* https://github.com/OpenSkywalking/skywalking-ui
+
+## Source and Intellectual Property Submission Plan
+The project is under Apache Licensed 2.0 already. As soon as Skywalking is approved to join Apache, we can transfer of source code to the Apache Foundation. There is no legal issue.
+
+## External Dependencies
+
+
+# Required Resources
+## Mailing Lists
+* private@skywalking.incubator.apache.org (moderated subscriptions)
+* commits@skywalking.incubator.apache.org
+* dev@skywalking.incubator.apache.org
+
+## Git Repositories
+* https://git-wip-us.apache.org/repos/asf/incubator-skywalking.git
+* https://git-wip-us.apache.org/repos/asf/incubator-skywalking-ui.git
+
+## Issue Tracking
+JIRA Project Skywalking
+
+## Initial Committer
+* 吴晟, Sheng Wu
+* 彭勇升, Yongsheng Peng
+* 张鑫, Xin Zhang
+* 高洪涛, Hongtao Gao
+* 王凯, Kai Wang
+* 李运涛, Yuntao Li
+* 汪盛, Sheng Wang
+* 司冬雪, Dongxue Si
+* 张科伟, Kewei Zhang
+
+## Sponsoring Entity
+We are requesting the Incubator to sponsor this project.
