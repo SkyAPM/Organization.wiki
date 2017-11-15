@@ -38,4 +38,4 @@ We are welcome and spend a lot of energy to help them.
 
 ## Community
 OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
-
+The contributors, who can provide employer informantions, are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor), cig.cn, hecom.cn, www.suixingpay.com**
