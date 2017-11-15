@@ -59,4 +59,12 @@ Gao Hongtao, our committer team member, is the major maintainer of [sharding-jdb
 The project are following these two experienced open source people's guidance.
 
 ## Homogenous Developers
-The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#Community) section.
+The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#community) section.
+
+# Reliance on Salaried Developers
+Most members of the PMC and Committer Team, are paid by their employer(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. Many of them have already changed the employers, including the founder himself, someone has changed more than once, but the contributions are never stopped. Skywalking and this distributed tracing field are very attractive, keeping contributions is also the important principle for OpenSkwaylking team to promote a contributor to our core team.
+
+## Relationships with Other Apache Products
+Not related with other Apache products directly.
+
+
