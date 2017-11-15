@@ -40,10 +40,21 @@ We are welcome and spend a lot of energy to help them.
 OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
 The contributors, who can provide employer informantions, are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor), jd.com, cig.cn, hecom.cn, www.suixingpay.com**.
 
-# Known Risks
+## Core Developers
+The core developers are a diverse group of experienced open source developers and team leaders.
+* [PMC members](https://github.com/OpenSkywalking/Organization/blob/master/README.md#project-management-committee-pmc)
+* [Committer Team members](https://github.com/OpenSkywalking/Organization/blob/master/README.md#committer-team)
+
+## Known Risks
 The project is well known in global tracing and APM field. Just the contributors, committers and confirmed product use cases are all from China. I am not sure this is a risk, but definitely a challenge to us.
 
-# Orphaned products
+## Orphaned products
 The contributors and community cooperation brings the project from a small concept into a real APM system. So far, many companies, e.g. Huawei DevCloud, dangdang.com, tydic, jd.com, have their own independency contribute team for Skywalking. So this is not risk of any signs of orphaned or abandoned code.
 
+## Inexperience with Open Source
+The founder of the project, Wu Sheng, is an open source lover. He contributed for these open source projects(not all): OpenTracing-Specification, OpenTracing-Java, Motan, Hprose, OpenTracing specification-zh, apache/incubator-rocketmq, since 2014.
+
+Gao Hongtao, our committer team member, is the major maintainer of [sharding-jdbc](https://github.com/shardingjdbc/sharding-jdbc) and [elastic-job](https://github.com/elasticjob/elastic-job) since 2014.
+
+The project are following these two experienced open source people's guidance.
 
