@@ -96,6 +96,19 @@ The project is under Apache Licensed 2.0 already. As soon as Skywalking is appro
 * Spring (Apache 2.0)
 * gson  (Apache 2.0)
 * httpcomponents (Apache 2.0)
+* log4j  (Apache 2.0)
+* vis (Apache 2.0)
+* webjars-boostrap  (Apache 2.0)
+* animate.css (MIT)
+* jquery (js.foundation)
+* jquery-ui (js.foundation)
+* jsView (MIT)
+* metisMenu (MIT)
+* d3 (BSD-3)
+* echarts (BSD-3)
+* DataTables (MIT)
+* requirejs (MIT)
+* vue (MIT)
 
 # Required Resources
 ## Mailing Lists
