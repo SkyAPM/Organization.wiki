@@ -16,8 +16,25 @@ OpenSkywalking is submitting this proposal to donate the Skywalking sources code
 Mircro-service, Cloud Native and container-based architecture system are becoming more and more popular, so the traditional monitoring, like application loggings, can provide less information because of the distributed isolates the relations. Based on the [Google Dapper paper](https://research.google.com/pubs/pub36356.html), many tracing systems born. OpenSkywalking decided to make the Skywalking is based on tracing, but not just tracing, it does more about reducing the sniffer(agent) cost, analysis and visualization. 
 
 # Rationale
+Skywalking includes these primary parts:
+1. Provide an anto-instrument sniffer, which is based on Javaagent and collects events and traces happend inside JVM, with a little CPU/Memory cost.
+1. An extendable `tracing data protocol suit` with gRPC and HTTP implementations, is compatible for other language agent or SDK. 
+1. Provide Collector, which accepts the `tracing data protocol suit`, and does the analysis and aggregation inside for detecting the relationships among applications and services, generating the metrics, and altering.
+1. Provided our own UI, which visualizes the topological graph of related applications and services, trace stack, metrics and alerting.
+
+Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`.
+
 There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
 The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us more global contributors and more popular. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
 
 # Initial Goals
-Our initial goals are to bring Skywalking, SkywalkingUI and the documents about them into the ASF.
+Our initial goals are to bring Skywalking into the ASF. The most important things are following ASF's governance module, and integrating with Apache development process. Also move the existing codebase to Apache.
+
+# Current Status
+## Meritocracy
+Skywalking was originally created by [Wu Sheng 吴晟](https://github.com/wu-sheng) in May 2015, and opened in GitHub in 08/11 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
+Also after I joined Huawei in this year, Huawei DevCloud decided to contribute and support the project. So I personally teach the interested developers, and help them to join the community fast. So we set `Huawei Devcloud Contributor Team` for team.
+We are welcome and spend a lot of energy to help them.
+
+## Community
+
