@@ -58,3 +58,5 @@ Gao Hongtao, our committer team member, is the major maintainer of [sharding-jdb
 
 The project are following these two experienced open source people's guidance.
 
+## Homogenous Developers
+The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#Community) section.
