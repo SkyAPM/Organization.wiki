@@ -82,7 +82,20 @@ https://github.com/OpenSkywalking/skywalking/wiki
 The project is under Apache Licensed 2.0 already. As soon as Skywalking is approved to join Apache, we can transfer of source code to the Apache Foundation. There is no legal issue.
 
 ## External Dependencies
-
+* Byte-buddy (Apache 2.0)
+* gRPC (Apache 2.0)
+* netty (Apache 2.0)
+* guava (Apache 2.0)
+* elasticsearch (Apache 2.0)
+* H2 Driver (MPL 2.0 or EPL 1.0)
+* Zookeeper Client (Apache 2.0)
+* disruptor (Apache 2.0)
+* junit (MPL)
+* mockito (MIT)
+* powermock (Apache 2.0)
+* Spring (Apache 2.0)
+* gson  (Apache 2.0)
+* httpcomponents (Apache 2.0)
 
 # Required Resources
 ## Mailing Lists
