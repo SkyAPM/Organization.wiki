@@ -22,7 +22,7 @@ Skywalking includes these primary parts:
 1. Provide Collector, which accepts the `tracing data protocol suit`, and does the analysis and aggregation inside for detecting the relationships among applications and services, generating the metrics, and altering.
 1. Provided our own UI, which visualizes the topological graph of related applications and services, trace stack, metrics and alerting.
 
-Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`. The founder of the project, Wu Sheng, is the member of these organizations, 
+Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`. The founder of the project, Sheng Wu, is the member of these organizations, 
 
 There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
 The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us works in a more global and open way. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
@@ -32,9 +32,9 @@ Our initial goals are to bring Skywalking into the ASF. The most important thing
 
 # Current Status
 ## Meritocracy
-Skywalking was originally created by [Wu Sheng 吴晟](https://github.com/wu-sheng) in May 2015, and opened in GitHub in 08/11 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
-Also after I joined Huawei in this year, Huawei DevCloud decided to contribute and support the project. So I personally teach the interested developers, and help them to join the community fast. So we set `Huawei Devcloud Contributor Team` for team.
-We are welcome and spend a lot of energy to help them.
+Skywalking was originally created by [Sheng Wu,  吴晟](https://github.com/wu-sheng) himself in May 2015, and opened in GitHub in 08/11 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
+Also after the founder, Sheng Wu, joined Huawei in 2017, Huawei DevCloud decided to contribute and support the project. So he personally leads the interested developers, and helps them to join the community fast. Now we have set `Huawei Devcloud Contributor Team` for them.
+We are welcome and spend a lot of energy to help anyone wants to contribute.
 
 ## Community
 OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
@@ -46,15 +46,15 @@ The core developers are a diverse group of experienced open source developers an
 * [Committer Team members](https://github.com/OpenSkywalking/Organization/blob/master/README.md#committer-team)
 
 ## Known Risks
-The project is well known in global tracing and APM field. Just the contributors, committers and confirmed product use cases are all from China. I am not sure this is a risk, but definitely a challenge to us.
+The project is well known in global tracing and APM field, and live more than 2 years. We are not sure there exists a risk, but definitely have a challenge for us. So far, the contributors, committers and confirmed product use cases are all from China. 
 
 ## Orphaned products
 The contributors and community cooperation brings the project from a small concept into a real APM system. So far, many companies, e.g. Huawei DevCloud, dangdang.com, tydic, jd.com, have their own independency contribute team for Skywalking. So this is not risk of any signs of orphaned or abandoned code.
 
 ## Inexperience with Open Source
-The founder of the project, Wu Sheng, is an open source lover. He contributed for these open source projects(not all): OpenTracing-Specification, OpenTracing-Java, Motan, Hprose, OpenTracing specification-zh, apache/incubator-rocketmq, since 2014.
+The founder of the project, Sheng Wu, is an open source lover. He contributed for these open source projects(not all): OpenTracing-Specification, OpenTracing-Java, Motan, Hprose, OpenTracing specification-zh, apache/incubator-rocketmq, since 2014.
 
-Gao Hongtao, our committer team member, is the major maintainer of [sharding-jdbc](https://github.com/shardingjdbc/sharding-jdbc) and [elastic-job](https://github.com/elasticjob/elastic-job) since 2014.
+Hongtao Gao, our committer team member, is the major maintainer of [sharding-jdbc](https://github.com/shardingjdbc/sharding-jdbc) and [elastic-job](https://github.com/elasticjob/elastic-job) since 2014.
 
 The project are following these two experienced open source people's guidance. And glad to learn from Apache Way.
 
@@ -62,7 +62,7 @@ The project are following these two experienced open source people's guidance. A
 The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#community) section.
 
 ## Reliance on Salaried Developers
-Most members of the PMC and Committer Team, are paid by their employer(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. Many of them have already changed the employers, including the founder himself, even someone has changed more than once in this nearly three years, but the contributions are never stopped. We don't depend on salaried contributors only. Skywalking itself and this distributed tracing field are very attractive. Keeping contributions is also the important principle for OpenSkwaylking team to promote a contributor to our core team.
+First of all, most members of the PMC and Committer Team, are paid by their employers(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. But we have to say, many of them have more than one employer in the past 3 years contribution, but the contributions are never stopped. We don't just depend on salaried contributors only. Skywalking itself and this distributed tracing field are very attractive and important for every company the contributors work in, and they have no reason to stop them. Keeping contributions is also the important principle for OpenSkwaylking team to promote a contributor to our core team.
 
 ## Relationships with Other Apache Products
 Not related with other Apache products directly.
