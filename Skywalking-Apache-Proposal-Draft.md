@@ -32,7 +32,7 @@ Our initial goals are to bring Skywalking into the ASF. The most important thing
 
 # Current Status
 ## Meritocracy
-Skywalking was originally created by [Sheng Wu,  吴晟](https://github.com/wu-sheng) himself in May 2015, and opened in GitHub in 08/11 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
+Skywalking was originally created by [Sheng Wu,  吴晟](https://github.com/wu-sheng) himself in May 2015, and opened in GitHub in Nov. 8th, 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
 Also after the founder, Sheng Wu, joined Huawei in 2017, Huawei DevCloud decided to contribute and support the project. So he personally leads the interested developers, and helps them to join the community fast. Now we have set `Huawei Devcloud Contributor Team` for them.
 We are welcome and spend a lot of energy to help anyone wants to contribute.
 
