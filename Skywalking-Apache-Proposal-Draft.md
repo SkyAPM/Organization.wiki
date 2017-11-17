@@ -1,7 +1,7 @@
 _Follow the Apache guide: [Guide :: A Guide To Proposal Creation](https://incubator.apache.org/guides/proposal.html)._
 
 # Abstract 
-Skywalking is an APM(application performance monitor), specially for mircro-service, Cloud Native and container-based architecture system. Also known as a distributed tracing system. It provides an automatic way to instrument application, which means don't need to change any source codes of the target application; and an collector with an very high efficiency streaming module.
+Skywalking is an APM(application performance monitor), specially for micro-service, Cloud Native and container-based architecture system. Also known as a distributed tracing system. It provides an automatic way to instrument application, which means don't need to change any source codes of the target application; and an collector with an very high efficiency streaming module.
 
 # Proposal
 The goal of this proposal is to bring the existing [Skywalking](https://github.com/OpenSkywalking/skywalking) codebase and existing developers into the Apache Software Foundation (ASF) in order to build a global, diverse and self-governed open source community in APM field. 
