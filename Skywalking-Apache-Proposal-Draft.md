@@ -1,44 +1,44 @@
 _Follow the Apache guide: [Guide :: A Guide To Proposal Creation](https://incubator.apache.org/guides/proposal.html)._
 
 # Abstract 
-Skywalking is an APM(application performance monitor), specially for micro-service, Cloud Native and container-based architecture system. Also known as a distributed tracing system. It provides an automatic way to instrument application, which means don't need to change any source codes of the target application; and an collector with an very high efficiency streaming module.
+Skywalking is an APM (application performance monitor), especially for microservice, Cloud Native and container-based architecture systems. Also known as a distributed tracing system. It provides an automatic way to instrument applications: no need to change any of the source code of the target application; and an collector with an very high efficiency streaming module.
 
 # Proposal
-The goal of this proposal is to bring the existing [Skywalking](https://github.com/OpenSkywalking/skywalking) codebase and existing developers into the Apache Software Foundation (ASF) in order to build a global, diverse and self-governed open source community in APM field. 
+The goal of this proposal is to bring the existing [Skywalking](https://github.com/OpenSkywalking/skywalking) codebase and existing developers and community into the Apache Software Foundation (ASF) in order to build a global, diverse and self-governed open source community in APM field. 
 
-This project started in Open Source on GitHub about more than 2 years ago. Beginning with a small SDK and collector. So far the [OpenSkywalking](https://github.com/OpenSkywalking/Organization) governs the project through the PMC, Committer Team. The Major contributors are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor)**. 
+This project started in Open Source on GitHub about more than 2 years ago. Beginning with a small SDK and collector. So far the [OpenSkywalking](https://github.com/OpenSkywalking/Organization) governs the project through the PMC and Committer Team. The major contributors are from **Huawei DevCloud Team**, **Tydic**, **Oneapm** (APM vendor),  **Alibaba Group**, **dangdang.com** and **cloudwise** (APM vendor). 
 
-OpenSkywalking is submitting this proposal to donate the Skywalking sources code and  associated artifacts (documentation, web site content, wiki, etc.) to the Apache Software Foundation Incubator under the Apache License, Version 2.0 and is asking Incubator PMC to establish an open source community. These artifacts are currently available on GitHub at https://github.com/OpenSkywalking and include:
+OpenSkywalking is submitting this proposal to donate the Skywalking sources code and  associated artifacts (documentation, web site content, wiki, etc.) to the Apache Software Foundation Incubator under the Apache License, Version 2.0. These artifacts are currently available on GitHub at https://github.com/OpenSkywalking and include:
 * Skywalking: The java sniffer(agent) for collecting data, and collector for analysing and persistence.
 * Skywalking-UI: The web UI for skywalking APM
 
 # Background
-Mircro-service, Cloud Native and container-based architecture system are becoming more and more popular, so the traditional monitoring, like application loggings, can provide less information because of the distributed isolates the relations. Based on the [Google Dapper paper](https://research.google.com/pubs/pub36356.html), many tracing systems born. OpenSkywalking decided to make the Skywalking is based on tracing, but not just tracing, it does more about reducing the sniffer(agent) cost, analysis and visualization. 
+Mircro-service, Cloud Native and container-based architecture system are becoming more and more popular, so the traditional monitoring, like application loggings, can provide less information because of the distributed isolates the relations. Based on the [Google Dapper paper](https://research.google.com/pubs/pub36356.html), many tracing systems born. The OpenSkywalking organisation was created with  Skywalking made based on tracing, but not just tracing, it adds additional value by reducing the sniffer (agent) cost, analysis and visualization. 
 
 # Rationale
 Skywalking includes these primary parts:
-1. Provide an anto-instrument sniffer, which is based on Javaagent and collects events and traces happend inside JVM, with a little CPU/Memory cost.
+1. Provide an anto-instrument sniffer, which is based on Javaagent and collects events and traces happened inside JVM, with little CPU/Memory cost.
 1. An extendable `tracing data protocol suit` with gRPC and HTTP implementations, is compatible for other language agent or SDK. 
 1. Provide Collector, which accepts the `tracing data protocol suit`, and does the analysis and aggregation inside for detecting the relationships among applications and services, generating the metrics, and altering.
 1. Provided our own UI, which visualizes the topological graph of related applications and services, trace stack, metrics and alerting.
 
 Also, Skywalking team is passionate about community cooperations. Skywalking is a supported tracer and member of [OpenTracing](http://opentracing.io). Also we take part in the [TraceContext Specs](https://github.com/TraceContext/tracecontext-spec), which is about `tracing context propagation format`. The founder of the project, Sheng Wu, is the member of these organizations, 
 
-There is a strong need for an open, easy-to-use APM for helping today's DevOps people to monitor their running system, and also easy to maintain and open enough to everyone.
-The skywalking has been an hot open source project in GitHub. We feel that moving it to Apache, can help us works in a more global and open way. Also because of Apache strong governance, hope to make the skywalking release versions are more reliable. After all, this kind of monitoring system is running in Application Zone.
+There is a strong need for an open, easy-to-use APM towards helping today's DevOps people to monitor their running systems, while also being easy and transparent to maintain and modify.
+The Skywalking has been an hot open source project in GitHub. We feel that by moving to Apache it will help us work in a more global and open way, presenting the project as a commercial friendly but vendor neutral technology. Under Apache's strong governance and existing processes, hope is also to make the Skywalking releases more reliable, as is crucial for monitoring systems running in any Application Zone.
 
 # Initial Goals
-Our initial goals are to bring Skywalking into the ASF. The most important things are following ASF's governance module, and integrating with Apache development process. Also move the existing codebase to Apache.
+Our initial goals are to bring Skywalking into the ASF. The most important things are following ASF's governance module, and integrating with Apache development process. Also moving the existing codebase to an Apache git repository.
 
 # Current Status
 ## Meritocracy
 Skywalking was originally created by [Sheng Wu,  吴晟](https://github.com/wu-sheng) himself in May 2015, and opened in GitHub in Nov. 8th, 2015. The project now has committers and users from many companies. The newer committers of the project are guided by the existed PMC and Committer Team members, by reviewing and discussing with them. When they are ready, PMC will start a vote to promote him/her to become a member of PMC and Committer Team.
-Also after the founder, Sheng Wu, joined Huawei in 2017, Huawei DevCloud decided to contribute and support the project. So he personally leads the interested developers, and helps them to join the community fast. Now we have set `Huawei Devcloud Contributor Team` for them.
-We are welcome and spend a lot of energy to help anyone wants to contribute.
+Also after the founder, Sheng Wu, joined Huawei in 2017, Huawei DevCloud decided to contribute and support the project. So he personally leads the interested developers, and helps them to join the community quickly and efficiently. Now we have set `Huawei Devcloud Contributor Team` for them.
+Contributions are always welcomed, highly valued. A lot of energy is allocated to ensure help to all wishing to contribute.
 
 ## Community
 OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
-The contributors, who can provide employer informantions, are from **Huawei DevCloud Team, Tydic, Oneapm(APM vendor),  Alibaba Group, dangdang.com and cloudwise(APM vendor), jd.com, cig.cn, hecom.cn, www.suixingpay.com**.
+The contributors, who can provide employer informantions, are from **Huawei DevCloud Team**, **Tydic**, **Oneapm** (APM vendor), **Alibaba Group**, **dangdang.com**, **cloudwise** (APM vendor), **jd.com**, **cig.cn**, **hecom.cn**, and **www.suixingpay.com**.
 
 ## Core Developers
 The core developers are a diverse group of experienced open source developers and team leaders.
@@ -56,19 +56,19 @@ The founder of the project, Sheng Wu, is an open source lover. He contributed fo
 
 Hongtao Gao, our committer team member, is the major maintainer of [sharding-jdbc](https://github.com/shardingjdbc/sharding-jdbc) and [elastic-job](https://github.com/elasticjob/elastic-job) since 2014.
 
-The project are following these two experienced open source people's guidance. And glad to learn from Apache Way.
+The project are following these two experienced open source people's guidance. And glad to learn from the Apache Way.
 
 ## Homogenous Developers
-The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. I mentioned this before in [Community](#community) section.
+The confirmed contributors list: https://github.com/OpenSkywalking/Organization/blob/master/README.md#contributors. As mentioned above in the [Community](#community) section.
 
 ## Reliance on Salaried Developers
-First of all, most members of the PMC and Committer Team, are paid by their employers(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. But we have to say, many of them have more than one employer in the past 3 years contribution, but the contributions are never stopped. We don't just depend on salaried contributors only. Skywalking itself and this distributed tracing field are very attractive and important for every company the contributors work in, and they have no reason to stop them. Keeping contributions is also the important principle for OpenSkwaylking team to promote a contributor to our core team.
+First of all, most members of the PMC and Committer Team, are paid by their employers(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. But we have to say, many of them have more than one employer in the past 3 years contribution, but the contributions are never stopped. We don't just depend on salaried contributors only. Skywalking itself and the distributed tracing field are very attractive and important for every company the contributors work in, and they have no reason to stop them. Contributions and new committers are expected.
 
 ## Relationships with Other Apache Products
 Not related with other Apache products directly.
 
 ## A Excessive Fascination with the Apache Brand
-The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. But we will not use the Apache brand for marketing and persuading some people or organization to join us. Further more, with the help of Incubator PMC, we make sure that we can follow the rules and ensure the brand policies are repected.
+The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. The Apache brand will be duly respected and honored in regards to  marketing and publicity. Further more, with the help of Incubator PMC, we will make every effort to follow the rules and policies of the ASF.
 
 ## Documentation
 Documents are hosted in GitHub WIKI:
@@ -80,6 +80,7 @@ https://github.com/OpenSkywalking/skywalking/wiki
 
 ## Source and Intellectual Property Submission Plan
 The project is under Apache Licensed 2.0 already. As soon as Skywalking is approved to join Apache, we can transfer of source code to the Apache Foundation. There is no legal issue.
+All source artifacts (code and documentation) will be assigned copyright to the ASF. Currently all artifacts are copyright to 'OpenSkywalking Organization', so effort in this process pertains mostly to obtaining the individual and corporation contributor agreements (ICLAs and CCLAs) from all committers and PMC.
 
 ## External Dependencies
 * Byte-buddy (Apache 2.0)
