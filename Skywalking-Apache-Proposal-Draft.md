@@ -135,5 +135,11 @@ JIRA Project Skywalking
 * 司冬雪, Dongxue Si
 * 张科伟, Kewei Zhang
 
+# Champion
+
+# Mentors
+* Michael Semb Wever
+* Luke Han
+
 ## Sponsoring Entity
 We are requesting the Incubator to sponsor this project.
