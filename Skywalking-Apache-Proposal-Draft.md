@@ -75,8 +75,8 @@ HBase was used as a backend before being rewritten, and that ZooKeeper, httpcomp
 The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. The Apache brand will be duly respected and honored in regards to  marketing and publicity. Further more, with the help of Incubator PMC, we will make every effort to follow the rules and policies of the ASF.
 
 ## Documentation
-Documents are hosted in GitHub WIKI:
-https://github.com/OpenSkywalking/skywalking/wiki
+* https://github.com/OpenSkywalking/skywalking/tree/master/docs
+* https://github.com/OpenSkywalking/skywalking/wiki
 
 ## Initial Source
 * https://github.com/OpenSkywalking/skywalking
