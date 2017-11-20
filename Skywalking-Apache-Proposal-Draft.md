@@ -41,7 +41,7 @@ Also after the founder, Sheng Wu, joined Huawei in 2017, Huawei DevCloud decided
 Contributions are always welcomed, highly valued. A lot of energy is allocated to ensure help to all wishing to contribute.
 
 ## Community
-OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedback and feedbacks from their actual scenarios.
+OpenSkwaylking is supported by 5 companies: Huawei, shurenyun.com, dangdang.com, tydic, nutz.cn , which are both contributing to the project and also used it in product, also provide many important feedbacks from their actual scenarios.
 The contributors, who can provide employer informantions, are from **Huawei DevCloud Team**, **Tydic**, **Oneapm** (APM vendor), **Alibaba Group**, **dangdang.com**, **cloudwise** (APM vendor), **jd.com**, **cig.cn**, **hecom.cn**, and **www.suixingpay.com**.
 
 ## Core Developers
