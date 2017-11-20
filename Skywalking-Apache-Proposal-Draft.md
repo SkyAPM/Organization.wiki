@@ -152,7 +152,7 @@ _Voted for skywalking Incubator champion. [Check here](https://github.com/OpenSk
 
 # Mentors
 * Michael Semb Wever
-* Luke Han
+* Luke Han, lukehan@apache.org
 * Willem Ning Jiang, ningjiang@apache.org
 
 Skywalking received a lot helps from Michael Semb Wever about this proposal and Apache way. Set face-to-face meeting with three Apache members: Luke Han, Nicolas Hedhman, Willem Ning Jiang. They helps us a lot.
