@@ -12,7 +12,7 @@ OpenSkywalking is submitting this proposal to donate the Skywalking sources code
 * Skywalking: The java sniffer(agent) for collecting data, and collector for analysing and persistence.
 * Skywalking-UI: The web UI for skywalking APM
 
-_The OpenSkywalking organization voted for the proposal, and passed. [Check here](https://github.com/OpenSkywalking/Organization/issues/11)_
+_Voted on submitting the proposal to the Incubator. [Check here](https://github.com/OpenSkywalking/Organization/issues/11)_
 
 # Background
 Mircro-service, Cloud Native and container-based architecture system are becoming more and more popular, so the traditional monitoring, like application loggings, can provide less information because of the distributed isolates the relations. Based on the [Google Dapper paper](https://research.google.com/pubs/pub36356.html), many tracing systems born. The OpenSkywalking organisation was created with  Skywalking made based on tracing, but not just tracing, it adds additional value by reducing the sniffer (agent) cost, analysis and visualization. 
@@ -129,32 +129,33 @@ All source artifacts (code and documentation) will be assigned copyright to the 
 JIRA Project Skywalking
 
 ## Initial Incubator PMC
-* 吴晟, Sheng Wu
-* 彭勇升, Yongsheng Peng
-* 张鑫, Xin Zhang
+* 吴晟, Sheng Wu  @wu-sheng
+* 彭勇升, Yongsheng Peng  @peng-yongsheng
+* 张鑫, Xin Zhang  @ascrutae
 
 ## Initial Committer
-* 吴晟, Sheng Wu
-* 彭勇升, Yongsheng Peng
-* 张鑫, Xin Zhang
-* 高洪涛, Hongtao Gao
-* 柏杨, Yang Bai
-* 王凯, Kai Wang
-* 李运涛, Yuntao Li
-* 汪盛, Sheng Wang
-* 司冬雪, Dongxue Si
-* 张科伟, Kewei Zhang
+* 吴晟, Sheng Wu  @wu-sheng
+* 彭勇升, Yongsheng Peng  @peng-yongsheng
+* 张鑫, Xin Zhang  @ascrutae
+* 高洪涛, Hongtao Gao  @hanahmily
+* 柏杨, Yang Bai  @bai-yang
+* 王凯, Kai Wang  @oracle219
+* 李运涛, Yuntao Li  @lytscu
+* 汪盛, Sheng Wang  @titsquid
+* 司冬雪, Dongxue Si  @IluckySi
+* 张科伟, Kewei Zhang  @zhangkewei
 
 # Champion
 * Michael Semb Wever
 
-_The OpenSkywalking organization voted for the proposal, and passed. [Check here](https://github.com/OpenSkywalking/Organization/issues/12)_
+_Voted for skywalking Incubator champion. [Check here](https://github.com/OpenSkywalking/Organization/issues/12)_
 
 # Mentors
 * Michael Semb Wever
 * Luke Han
+* Willem Ning Jiang
 
-Skywalking received a lot helps from Michael Semb Wever about this proposal and Apache way. Set face-to-face meeting with three Apache members: Luke Han, Nicolas Hedhman, Williams Jiang. They helps us a lot.
+Skywalking received a lot helps from Michael Semb Wever about this proposal and Apache way. Set face-to-face meeting with three Apache members: Luke Han, Nicolas Hedhman, Willem Ning Jiang. They helps us a lot.
 
 ## Sponsoring Entity
 We are requesting the Incubator to sponsor this project.
