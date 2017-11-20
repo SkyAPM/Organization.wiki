@@ -129,6 +129,7 @@ JIRA Project Skywalking
 * 彭勇升, Yongsheng Peng
 * 张鑫, Xin Zhang
 * 高洪涛, Hongtao Gao
+* 柏杨, Yang Bai
 * 王凯, Kai Wang
 * 李运涛, Yuntao Li
 * 汪盛, Sheng Wang
