@@ -12,8 +12,12 @@ OpenSkywalking is submitting this proposal to donate the Skywalking sources code
 * Skywalking: The java sniffer(agent) for collecting data, and collector for analysing and persistence.
 * Skywalking-UI: The web UI for skywalking APM
 
+_The OpenSkywalking organization voted for the proposal, and passed. [Check here](https://github.com/OpenSkywalking/Organization/issues/11)_
+
 # Background
 Mircro-service, Cloud Native and container-based architecture system are becoming more and more popular, so the traditional monitoring, like application loggings, can provide less information because of the distributed isolates the relations. Based on the [Google Dapper paper](https://research.google.com/pubs/pub36356.html), many tracing systems born. The OpenSkywalking organisation was created with  Skywalking made based on tracing, but not just tracing, it adds additional value by reducing the sniffer (agent) cost, analysis and visualization. 
+
+In 2015, Skywalking project started, when service-oriented architecture became popular. At first, skywalking provided a very simple SDK, and collected data into a HBASE cluster. After we opened on the GitHub, the community gives the feedbacks about how difficult to maintain a HBase cluster, even harder than the applications under monitored. So, in 2.x 2016, skywalking provided a self-designed storage, and update the SDK to a javaagent with supporting auto-instrumentation. Then since 2017, more and more contributors joined, we set up the PMC team and committer team. Skywalking evolved to an APM, and more and more features provided since then.
 
 # Rationale
 Skywalking includes these primary parts:
@@ -65,7 +69,7 @@ The confirmed contributors list: https://github.com/OpenSkywalking/Organization/
 First of all, most members of the PMC and Committer Team, are paid by their employers(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. But we have to say, many of them have more than one employer in the past 3 years contribution, but the contributions are never stopped. We don't just depend on salaried contributors only. Skywalking itself and the distributed tracing field are very attractive and important for every company the contributors work in, and they have no reason to stop them. Contributions and new committers are expected.
 
 ## Relationships with Other Apache Products
-Not related with other Apache products directly.
+Not related with other Apache products directly. But we are considering all java projects, especially big data technology, e.g. Hadoop, Hbase, Cassandra.
 
 ## A Excessive Fascination with the Apache Brand
 The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. The Apache brand will be duly respected and honored in regards to  marketing and publicity. Further more, with the help of Incubator PMC, we will make every effort to follow the rules and policies of the ASF.
@@ -123,6 +127,11 @@ All source artifacts (code and documentation) will be assigned copyright to the 
 
 ## Issue Tracking
 JIRA Project Skywalking
+
+## Initial Incubator PMC
+* 吴晟, Sheng Wu
+* 彭勇升, Yongsheng Peng
+* 张鑫, Xin Zhang
 
 ## Initial Committer
 * 吴晟, Sheng Wu
