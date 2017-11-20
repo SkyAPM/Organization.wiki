@@ -146,10 +146,15 @@ JIRA Project Skywalking
 * 张科伟, Kewei Zhang
 
 # Champion
+* Michael Semb Wever
+
+_The OpenSkywalking organization voted for the proposal, and passed. [Check here](https://github.com/OpenSkywalking/Organization/issues/12)_
 
 # Mentors
 * Michael Semb Wever
 * Luke Han
+
+Skywalking received a lot helps from Michael Semb Wever about this proposal and Apache way. Set face-to-face meeting with three Apache members: Luke Han, Nicolas Hedhman, Williams Jiang. They helps us a lot.
 
 ## Sponsoring Entity
 We are requesting the Incubator to sponsor this project.
