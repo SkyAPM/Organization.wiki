@@ -146,12 +146,12 @@ JIRA Project Skywalking
 * 张科伟, Kewei Zhang  @zhangkewei
 
 # Champion
-* Michael Semb Wever
+* Michael Semb Wever, mck@apache.org
 
 _Voted for skywalking Incubator champion. [Check here](https://github.com/OpenSkywalking/Organization/issues/12)_
 
 # Mentors
-* Michael Semb Wever
+* Michael Semb Wever, mck@apache.org
 * Luke Han, lukehan@apache.org
 * Willem Ning Jiang, ningjiang@apache.org
 
