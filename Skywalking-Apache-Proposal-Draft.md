@@ -69,7 +69,7 @@ The confirmed contributors list: https://github.com/OpenSkywalking/Organization/
 First of all, most members of the PMC and Committer Team, are paid by their employers(Huawei, Tydic, dangdang.com and OneAPM) to contribute to this project. But we have to say, many of them have more than one employer in the past 3 years contribution, but the contributions are never stopped. We don't just depend on salaried contributors only. Skywalking itself and the distributed tracing field are very attractive and important for every company the contributors work in, and they have no reason to stop them. Contributions and new committers are expected.
 
 ## Relationships with Other Apache Products
-Not related with other Apache products directly. But we are considering all java projects, especially big data technology, e.g. Hadoop, Hbase, Cassandra.
+HBase was used as a backend before being rewritten, and that ZooKeeper, httpcomponents, log4j and junit are used. Also we are considering all java projects, especially big data technology, e.g. Hadoop, Hbase, Cassandra.
 
 ## A Excessive Fascination with the Apache Brand
 The ASF has a strong brand, and that brand is in itself attractive. Skywalking will benefit from world wide collaboration and use cases. The Apache brand will be duly respected and honored in regards to  marketing and publicity. Further more, with the help of Incubator PMC, we will make every effort to follow the rules and policies of the ASF.
