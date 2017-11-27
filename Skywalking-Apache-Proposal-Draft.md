@@ -1,3 +1,5 @@
+# MOVED – this draft proposal has been moved to https://wiki.apache.org/incubator/SkyWalkingProposal
+
 _Follow the Apache guide: [Guide :: A Guide To Proposal Creation](https://incubator.apache.org/guides/proposal.html)._
 
 # Abstract 
